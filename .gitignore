@@ -1,0 +1,5 @@
+build/
+lista-inicial.json
+*.wgt
+*.p12
+SamsungCertificate/
